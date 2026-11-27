@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marlowe &amp; Vane | Everyday fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stor.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">Marlowe &amp; Vane</a>
+
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="actions">
+      <button class="cart-button" id="cartButton" aria-label="View shopping cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 8h14l-1 12H6L5 8z"></path>
+          <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+        </svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Clothes you will reach for every morning</h1>
+        <p>Shirts, dresses, jackets and accessories in natural fabrics and quiet colours.</p>
+        <a href="#shop" class="button">Shop now</a>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-head">
+        <h2>Shop by category</h2>
+        <p>Pick a category and we will show you what is in stock.</p>
+      </div>
+
+      <div class="category-grid">
+        <button class="category-card" data-category="shirts">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMvK2wHWr8vh4Jg2NKD16tD1Snf8lpH_tmhqA1qAjyfA&s=10" alt="">
+          <span>Shirts</span>
+        </button>
+        <button class="category-card" data-category="dresses">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHGw5ZRaCoy9rSrdDIvYgRcgAKeI8IuytvKRB4bYG31w&s=10" alt="">
+          <span>Dresses</span>
+        </button>
+        <button class="category-card" data-category="jackets">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYUTNlr_-l1-CiSH-pkqaL0HOohETeAaJyLNEIy_5WJA&s" alt="">
+          <span>Jackets</span>
+        </button>
+        <button class="category-card" data-category="accessories">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYhNX03fcs6bVrCPLlowxsRJ0d_B6SruHveaiXbH5-xw&s" alt="">
+          <span>Accessories</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section shop" id="shop">
+      <div class="section-head">
+        <h2>New in the shop</h2>
+        <p>Filter by category to find what you need.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="shirts">Shirts</button>
+        <button class="filter-btn" data-category="dresses">Dresses</button>
+        <button class="filter-btn" data-category="jackets">Jackets</button>
+        <button class="filter-btn" data-category="accessories">Accessories</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-grid">
+      <div>
+        <h3>Marlowe &amp; Vane</h3>
+        <p>Everyday clothing made to last, designed in small batches.</p>
+      </div>
+      <div>
+        <h3>Visit or write to us</h3>
+        <p>24 Canal Street, Amsterdam</p>
+        <p>Open Tuesday to Saturday, 10:00 to 18:00</p>
+        <p>hello@marlowevane.example</p>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <ul class="social-links">
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.pinterest.com" target="_blank" rel="noopener">Pinterest</a></li>
+          <li><a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Marlowe &amp; Vane. All rights reserved.</p>
+  </footer>
+
+  <script src="stor.js"></script>
+</body>
+</html>
